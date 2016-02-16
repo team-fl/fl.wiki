@@ -1,3 +1,4 @@
+```
 //////////////////////////////////////////////////////////////////////////////// 
 // Welcome to the tutorial! This file is valid fl, you can run it in the 
 // interpreter by typing './shell tutorial.fl' in your shell. 
@@ -215,3 +216,4 @@ f(5);	  	    // ... returns 6.
 // of variables which is not accessible from outside the function body. 
 
 q;    		   // Raises an error, 'Unresolved symbol [q]'. 
+```
